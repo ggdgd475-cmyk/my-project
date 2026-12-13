@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кинотеатр Nova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="Nova на главную">
+        <span class="brand-mark">N</span>
+        <span>NOVA</span>
+      </a>
+      <nav class="nav-links" aria-label="Главная навигация">
+        <a class="active" href="#now">Афиша</a>
+        <a href="#schedule">Расписание</a>
+        <a href="#cinema">О кинотеатре</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" id="searchButton" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m2.35-5.15A7.5 7.5 0 1 1 4 11.5a7.5 7.5 0 0 1 15 0Z"/></svg>
+        </button>
+        <button class="city-button" type="button"><span class="city-dot"></span>Москва <span class="chevron">⌄</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-media"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-label">Премьера недели</span>
+        <h1>Дюна:<br>Часть вторая</h1>
+        <div class="hero-meta">
+          <span>2024</span><i></i><span>2 ч 46 мин</span><i></i><span>16+</span>
+        </div>
+        <p>Пол Атрейдес объединяется с Чани и фременами, чтобы отомстить заговорщикам против своей семьи.</p>
+        <div class="hero-actions">
+          <button class="primary-button" data-buy="Дюна: Часть вторая">Купить билет</button>
+          <button class="play-button" id="trailerButton" aria-label="Смотреть трейлер">
+            <span><svg viewBox="0 0 24 24"><path d="m9 7 8 5-8 5V7Z"/></svg></span>
+            Трейлер
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog section" id="now">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Сейчас в кино</h2>
+          <div class="filters" id="filters">
+            <button class="filter active" data-filter="all">Все</button>
+            <button class="filter" data-filter="action">Боевики</button>
+            <button class="filter" data-filter="drama">Драма</button>
+            <button class="filter" data-filter="fantasy">Фантастика</button>
+          </div>
+        </div>
+
+        <div class="movie-grid" id="movieGrid">
+          <article class="movie-card" data-category="action drama" data-title="Дюна: Часть вторая">
+            <div class="poster">
+              <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=85" alt="Постер «Дюна: Часть вторая»">
+              <span class="rating">8.6</span>
+              <span class="age">16+</span>
+            </div>
+            <h3>Дюна: Часть вторая</h3>
+            <p>Фантастика, приключения</p>
+            <button class="times" data-buy="Дюна: Часть вторая">12:40 · 15:20 · 19:10</button>
+          </article>
+
+          <article class="movie-card" data-category="action" data-title="Операция «Копье»">
+            <div class="poster">
+              <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=85" alt="Постер «Операция Копье»">
+              <span class="rating">7.9</span>
+              <span class="age">18+</span>
+            </div>
+            <h3>Операция «Копье»</h3>
+            <p>Боевик, триллер</p>
+            <button class="times" data-buy="Операция «Копье»">13:15 · 16:30 · 21:00</button>
+          </article>
+
+          <article class="movie-card" data-category="drama" data-title="Последний закат">
+            <div class="poster">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85" alt="Постер «Последний закат»">
+              <span class="rating">8.2</span>
+              <span class="age">12+</span>
+            </div>
+            <h3>Последний закат</h3>
+            <p>Драма, мелодрама</p>
+            <button class="times" data-buy="Последний закат">11:50 · 14:10 · 20:20</button>
+          </article>
+
+          <article class="movie-card" data-category="fantasy" data-title="Город мечты">
+            <div class="poster">
+              <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=85" alt="Постер «Город мечты»">
+              <span class="rating">7.7</span>
+              <span class="age">6+</span>
+            </div>
+            <h3>Город мечты</h3>
+            <p>Фэнтези, семейный</p>
+            <button class="times" data-buy="Город мечты">10:30 · 13:00 · 17:45</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="schedule section" id="schedule">
+      <div class="container schedule-inner">
+        <div>
+          <span class="eyebrow">Скоро в прокате</span>
+          <h2>Выбери удобный сеанс</h2>
+        </div>
+        <div class="date-list" id="dateList">
+          <button class="date active"><span>Сегодня</span><strong>13</strong></button>
+          <button class="date"><span>Пт</span><strong>14</strong></button>
+          <button class="date"><span>Сб</span><strong>15</strong></button>
+          <button class="date"><span>Вс</span><strong>16</strong></button>
+          <button class="date"><span>Пн</span><strong>17</strong></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cinema-info" id="cinema">
+      <div class="container info-grid">
+        <div class="info-copy">
+          <span class="eyebrow">Кинотеатр Nova</span>
+          <h2>Кино с новым<br>ощущением</h2>
+          <p>Премиальные залы, объёмный звук Dolby Atmos и удобные кресла. Мы сделали всё, чтобы погружение было абсолютным.</p>
+          <a class="text-link" href="#">Узнать больше <span>→</span></a>
+        </div>
+        <div class="info-photo">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=85" alt="Зал кинотеатра Nova">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="search-panel" id="searchPanel" aria-hidden="true">
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="Поиск фильма..." aria-label="Поиск фильма">
+      <button id="closeSearch" aria-label="Закрыть поиск">×</button>
+    </div>
+  </div>
+
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close-modal aria-label="Закрыть">×</button>
+      <span class="eyebrow">Бронирование</span>
+      <h2 id="modalTitle">Выбор сеанса</h2>
+      <p class="modal-movie" id="modalMovie"></p>
+      <div class="seat-map" id="seatMap" aria-label="Выбор места"></div>
+      <div class="booking-footer">
+        <div><small>Ваше место</small><strong id="selectedSeat">Не выбрано</strong></div>
+        <button class="primary-button" id="confirmBooking">Продолжить</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="Cinema.js"></script>
+</body>
+</html>
