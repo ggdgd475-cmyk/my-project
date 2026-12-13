@@ -3,6 +3,7 @@ name: Deploy static site to GitHub Pages
 on:
   push:
     branches:
+      - master
       - ggdgd475-cmyk-github-pages-site
   workflow_dispatch:
 
